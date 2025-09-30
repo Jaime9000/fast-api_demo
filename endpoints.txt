@@ -1,0 +1,7 @@
+t the API endpoints:
+GET http://localhost:8000/ - Welcome message
+GET http://localhost:8000/items - Get all items
+POST http://localhost:8000/items - Create a new item
+GET http://localhost:8000/items/{item_id} - Get specific item
+PUT http://localhost:8000/items/{item_id} - Update an item
+DELETE http://localhost:8000/items/{item_id} - Delete an item
